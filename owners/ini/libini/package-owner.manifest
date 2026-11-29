@@ -1,0 +1,5 @@
+: 1
+name: libini
+author-name: helmesjo
+author-email: helmesjo@gmail.com
+control: https://github.com/build2-packaging/ini.git
