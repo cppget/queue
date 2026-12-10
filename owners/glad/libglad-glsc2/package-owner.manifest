@@ -1,0 +1,5 @@
+: 1
+name: libglad-glsc2
+author-name: helmesjo
+author-email: helmesjo@gmail.com
+control: https://github.com/build2-packaging/glad.git
