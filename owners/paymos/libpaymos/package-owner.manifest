@@ -1,0 +1,5 @@
+: 1
+name: libpaymos
+author-name: Alex Volkov
+author-email: alex@paymos.io
+control: https://github.com/Paymos-labs/build2-paymos.git
